@@ -144,6 +144,8 @@ document.addEventListener('DOMContentLoaded', () => {
       lightboxVideo.pause();
       lightboxVideo.hidden = true;
       lightboxVideo.removeAttribute('src');
+      lightboxVideo.removeAttribute('poster');
+      lightboxVideo.load();
       lightboxImg.hidden = false;
       lightboxImg.src = item.src;
       lightboxImg.alt = item.caption;
@@ -165,6 +167,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!lightbox || !lightboxVideo || !lightboxImg) return;
     lightboxVideo.pause();
     lightboxVideo.removeAttribute('src');
+    lightboxVideo.removeAttribute('poster');
+    lightboxVideo.load();
     lightboxVideo.hidden = true;
     lightboxImg.removeAttribute('src');
     lightboxImg.hidden = true;

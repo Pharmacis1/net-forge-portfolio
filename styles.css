@@ -979,12 +979,18 @@ button {
   max-height: calc(92vh - 96px);
 }
 
+[hidden],
+.lightbox-stage [hidden] {
+  display: none !important;
+}
+
 .lightbox-stage img,
 .lightbox-stage video {
   max-width: 100%;
   max-height: calc(92vh - 100px);
   width: auto;
   height: auto;
+  object-fit: contain;
 }
 
 .hero-grid > *,
@@ -1120,5 +1126,76 @@ button {
     bottom: 8px;
     font-size: 0.68rem;
     max-width: calc(100% - 16px);
+  }
+
+  .project-card {
+    gap: 12px;
+  }
+
+  .project-tags {
+    gap: 5px;
+    margin-bottom: 10px;
+  }
+
+  .project-tags .badge {
+    padding: 2px 7px;
+    font-size: 0.68rem;
+    line-height: 1.25;
+  }
+
+  .card-extra-views {
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  .card-extra-views .btn--subtle {
+    min-height: 30px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+
+  .lightbox {
+    padding: 10px;
+  }
+
+  .lightbox-dialog {
+    padding: 12px;
+    gap: 10px;
+    max-height: 94vh;
+  }
+
+  .lightbox-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .lightbox-caption {
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+
+  .lightbox-controls {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+  }
+
+  .lightbox-controls .btn {
+    min-height: 36px;
+    padding: 6px 8px;
+    font-size: 0.8125rem;
+  }
+
+  .lightbox-stage {
+    max-height: calc(94vh - 130px);
+  }
+
+  .lightbox-stage img,
+  .lightbox-stage video {
+    max-height: calc(94vh - 134px);
+    width: 100%;
+    height: auto;
   }
 }
