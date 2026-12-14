@@ -295,7 +295,7 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
   gap: 40px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .hero-badges {
@@ -365,21 +365,24 @@ button {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 24px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .profile-head {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding-bottom: 18px;
+  gap: 20px;
+  padding-bottom: 20px;
   border-bottom: 1px solid var(--border);
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .profile-avatar {
-  width: 68px;
-  height: 68px;
+  width: 124px;
+  height: 124px;
   border-radius: var(--radius);
   object-fit: cover;
   border: 1px solid var(--border-strong);
@@ -388,7 +391,7 @@ button {
 
 .profile-name {
   font-family: var(--font-display);
-  font-size: 1.55rem;
+  font-size: 1.85rem;
   font-weight: 700;
   line-height: 1.1;
   margin: 0 0 4px;
@@ -1099,6 +1102,15 @@ button {
   .contact-main,
   .contact-tips {
     padding: 18px;
+  }
+
+  .profile-head {
+    gap: 14px;
+  }
+
+  .profile-avatar {
+    width: 92px;
+    height: 92px;
   }
 
   .brand-domain {
